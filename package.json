@@ -1,0 +1,12 @@
+{
+  "name": "dsh-opencode-zen-free-bridge",
+  "version": "0.1.29-bridge.1",
+  "private": true,
+  "description": "Unofficial local bridge patch for jiesou/dsh-opencode-zen-free-provider (DSH + official opencode CLI), MIT",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "install-patch": "node install.mjs"
+  }
+}
